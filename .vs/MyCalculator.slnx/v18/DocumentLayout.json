@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\roma\\source\\repos\\MyCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DF5191-01C5-297F-6EF8-5DD792D9F98A}|MyCalculatorTests\\MyCalculatorTests.vcxproj|C:\\Users\\roma\\source\\repos\\MyCalculator\\MyCalculatorTests\\MyCalculatorTests.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B0DF5191-01C5-297F-6EF8-5DD792D9F98A}|MyCalculatorTests\\MyCalculatorTests.vcxproj|solutionrelative:MyCalculatorTests\\MyCalculatorTests.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DF5191-01C5-297F-6EF8-5DD792D9F98A}|MyCalculatorTests\\MyCalculatorTests.vcxproj|C:\\Users\\roma\\source\\repos\\MyCalculator\\Calculator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B0DF5191-01C5-297F-6EF8-5DD792D9F98A}|MyCalculatorTests\\MyCalculatorTests.vcxproj|solutionrelative:Calculator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DF5191-01C5-297F-6EF8-5DD792D9F98A}|MyCalculatorTests\\MyCalculatorTests.vcxproj|C:\\Users\\roma\\source\\repos\\MyCalculator\\CALCULATOR.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B0DF5191-01C5-297F-6EF8-5DD792D9F98A}|MyCalculatorTests\\MyCalculatorTests.vcxproj|solutionrelative:CALCULATOR.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculator.h",
+              "DocumentMoniker": "C:\\Users\\roma\\source\\repos\\MyCalculator\\Calculator.h",
+              "RelativeDocumentMoniker": "Calculator.h",
+              "ToolTip": "C:\\Users\\roma\\source\\repos\\MyCalculator\\Calculator.h",
+              "RelativeToolTip": "Calculator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-06T11:09:06.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculator.cpp",
+              "DocumentMoniker": "C:\\Users\\roma\\source\\repos\\MyCalculator\\Calculator.cpp",
+              "RelativeDocumentMoniker": "Calculator.cpp",
+              "ToolTip": "C:\\Users\\roma\\source\\repos\\MyCalculator\\Calculator.cpp",
+              "RelativeToolTip": "Calculator.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-06T11:06:11.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyCalculatorTests.cpp",
+              "DocumentMoniker": "C:\\Users\\roma\\source\\repos\\MyCalculator\\MyCalculatorTests\\MyCalculatorTests.cpp",
+              "RelativeDocumentMoniker": "MyCalculatorTests\\MyCalculatorTests.cpp",
+              "ToolTip": "C:\\Users\\roma\\source\\repos\\MyCalculator\\MyCalculatorTests\\MyCalculatorTests.cpp",
+              "RelativeToolTip": "MyCalculatorTests\\MyCalculatorTests.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-06T11:05:48.212Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

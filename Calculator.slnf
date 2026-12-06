@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "MyCalculator.slnx",
+    "projects": [
+      "MyCalculator\\MyCalculator.vcxproj"
+    ]
+  }
+}

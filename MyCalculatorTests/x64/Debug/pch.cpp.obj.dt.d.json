@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\roma\\source\\repos\\mycalculator\\mycalculatortests\\pch.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\roma\\source\\repos\\mycalculator\\mycalculatortests\\pch.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
